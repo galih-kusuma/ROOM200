@@ -1,0 +1,19 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Roboto+Mono:wght@300;400;500;700&display=swap');
+
+/* Base Styles */
+body { 
+    font-family: 'Roboto Mono', monospace; 
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6, .brand-font { 
+    font-family: 'Anton', sans-serif; 
+    letter-spacing: 0.05em; 
+    text-transform: uppercase; 
+}
+
+/* Utilities */
+.sharp-edge { 
+    border-radius: 0 !important; 
+}

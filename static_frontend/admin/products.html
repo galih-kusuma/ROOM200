@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Products - ROOM200 Admin</title>
+
+    <!-- Fonts -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Styles -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white text-black flex flex-col min-h-screen">
+
+    <!-- Admin Navbar -->
+    <nav class="bg-white border-b-2 border-black sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="dashboard.html" class="text-4xl font-bold tracking-tighter brand-font text-black">
+                        ROOM200<span class="text-red-600">.</span> ADMIN
+                    </a>
+                </div>
+
+                <!-- Admin Links -->
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-8 items-center">
+                    <a href="dashboard.html"
+                        class="inline-flex items-center px-3 py-1 border-b-2 border-transparent text-gray-500 hover:text-black hover:bg-gray-100 text-sm font-bold uppercase tracking-widest transition-colors duration-300">
+                        Dashboard
+                    </a>
+                    <a href="products.html"
+                        class="inline-flex items-center px-3 py-1 border-b-2 border-black bg-black text-white text-sm font-bold uppercase tracking-widest transition-colors duration-300">
+                        Products
+                    </a>
+                    <a href="orders.html"
+                        class="inline-flex items-center px-3 py-1 border-b-2 border-transparent text-gray-500 hover:text-black hover:bg-gray-100 text-sm font-bold uppercase tracking-widest transition-colors duration-300">
+                        Orders
+                    </a>
+                    <a href="../index.html"
+                        class="inline-flex items-center px-3 py-1 border-2 border-red-600 text-red-600 hover:bg-red-600 hover:text-white text-sm font-bold uppercase tracking-widest transition-colors duration-300 transform -skew-x-6">
+                        Logout
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex justify-between items-center mb-12 border-b-4 border-black pb-6">
+                <h1 class="text-6xl font-extrabold text-black uppercase tracking-tighter brand-font italic">
+                    Product List
+                </h1>
+                <a href="#"
+                    class="px-8 py-4 bg-black text-white text-lg font-bold uppercase tracking-widest hover:bg-white hover:text-black border-4 border-black transition-all shadow-[8px_8px_0_0_#gray-400] hover:shadow-none hover:translate-x-[4px] hover:translate-y-[4px]">
+                    + Add New
+                </a>
+            </div>
+
+            <div class="overflow-x-auto border-4 border-black shadow-[12px_12px_0_0_#000]">
+                <table class="min-w-full divide-y-4 divide-black">
+                    <thead class="bg-black text-white">
+                        <tr>
+                            <th scope="col"
+                                class="px-6 py-4 text-left text-sm font-bold uppercase tracking-widest font-mono">Image
+                            </th>
+                            <th scope="col"
+                                class="px-6 py-4 text-left text-sm font-bold uppercase tracking-widest font-mono">Name
+                            </th>
+                            <th scope="col"
+                                class="px-6 py-4 text-left text-sm font-bold uppercase tracking-widest font-mono">
+                                Category</th>
+                            <th scope="col"
+                                class="px-6 py-4 text-left text-sm font-bold uppercase tracking-widest font-mono">Price
+                            </th>
+                            <th scope="col"
+                                class="px-6 py-4 text-left text-sm font-bold uppercase tracking-widest font-mono">Stock
+                            </th>
+                            <th scope="col"
+                                class="px-6 py-4 text-right text-sm font-bold uppercase tracking-widest font-mono">
+                                Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y-2 divide-black bg-white">
+                        <!-- Product 1 -->
+                        <tr class="hover:bg-gray-50 transition-colors group">
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="flex-shrink-0 h-20 w-20 border-2 border-black p-1 bg-white">
+                                    <img class="h-full w-full object-cover grayscale group-hover:grayscale-0 transition-all duration-300"
+                                        src="../assets/images/men.jfif" alt="">
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-lg font-bold text-black uppercase tracking-wide brand-font">Vintage
+                                    Sneakers</div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <span
+                                    class="px-3 py-1 text-xs font-bold uppercase tracking-widest bg-gray-200 text-black border border-black transform -rotate-2 inline-block">
+                                    Footwear
+                                </span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500 font-mono">
+                                <div class="flex flex-col">
+                                    <span class="text-red-600 font-bold text-lg">Rp 800.000</span>
+                                    <span class="text-xs line-through text-gray-400 decoration-red-600">Rp
+                                        1.000.000</span>
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-lg font-bold text-black font-mono">
+                                15
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+                                <a href="#"
+                                    class="inline-block text-black hover:text-white hover:bg-black px-3 py-1 border-2 border-black font-bold uppercase tracking-wider mr-2 transition-all">Edit</a>
+                                <button
+                                    class="text-white bg-red-600 hover:bg-red-700 px-3 py-1 border-2 border-black font-bold uppercase tracking-wider transition-all">Delete</button>
+                            </td>
+                        </tr>
+
+                        <!-- Product 2 -->
+                        <tr class="hover:bg-gray-50 transition-colors group">
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="flex-shrink-0 h-20 w-20 border-2 border-black p-1 bg-white">
+                                    <img class="h-full w-full object-cover grayscale group-hover:grayscale-0 transition-all duration-300"
+                                        src="../assets/images/women.jfif" alt="">
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-lg font-bold text-black uppercase tracking-wide brand-font">Wool Jacket
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <span
+                                    class="px-3 py-1 text-xs font-bold uppercase tracking-widest bg-gray-200 text-black border border-black transform rotate-2 inline-block">
+                                    Clothing
+                                </span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500 font-mono">
+                                <span class="text-black font-bold text-lg">Rp 1.500.000</span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-lg font-bold text-black font-mono">
+                                5
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+                                <a href="#"
+                                    class="inline-block text-black hover:text-white hover:bg-black px-3 py-1 border-2 border-black font-bold uppercase tracking-wider mr-2 transition-all">Edit</a>
+                                <button
+                                    class="text-white bg-red-600 hover:bg-red-700 px-3 py-1 border-2 border-black font-bold uppercase tracking-wider transition-all">Delete</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="flex justify-between items-center bg-gray-100 p-4 border-t-2 border-black">
+                    <span class="text-sm font-bold font-mono uppercase tracking-widest">Showing 1 to 2 of 12
+                        results</span>
+                    <div class="flex gap-2">
+                        <button
+                            class="px-4 py-2 border-2 border-gray-300 text-gray-400 font-bold uppercase tracking-widest cursor-not-allowed text-xs"
+                            disabled>Previous</button>
+                        <button
+                            class="px-4 py-2 border-2 border-black bg-white hover:bg-black hover:text-white text-black font-bold uppercase tracking-widest text-xs transition-all">Next</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

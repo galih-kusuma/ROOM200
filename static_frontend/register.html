@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>REGISTER - ROOM200</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto+Mono:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Styles -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white text-black flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="bg-white border-b-2 border-black sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="text-4xl text-black tracking-tighter brand-font">
+                        ROOM200<span class="text-red-600">.</span>
+                    </a>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-8 items-center">
+                    <a href="index.html"
+                        class="inline-flex items-center px-3 py-1 border-b-2 border-transparent text-gray-500 hover:text-black hover:bg-gray-100 text-sm font-bold uppercase tracking-widest transition-colors duration-300">
+                        HOME
+                    </a>
+                    <a href="shop.html"
+                        class="inline-flex items-center px-3 py-1 border-b-2 border-transparent text-gray-500 hover:text-black hover:bg-gray-100 text-sm font-bold uppercase tracking-widest transition-colors duration-300">
+                        MEN
+                    </a>
+                    <a href="shop.html"
+                        class="inline-flex items-center px-3 py-1 border-b-2 border-transparent text-gray-500 hover:text-black hover:bg-gray-100 text-sm font-bold uppercase tracking-widest transition-colors duration-300">
+                        WOMEN
+                    </a>
+                    <a href="shop.html"
+                        class="inline-flex items-center px-3 py-1 border-b-2 border-transparent text-gray-500 hover:text-black hover:bg-gray-100 text-sm font-bold uppercase tracking-widest transition-colors duration-300">
+                        ACCESSORIES
+                    </a>
+                    <a href="shop.html"
+                        class="text-red-600 hover:text-white hover:bg-red-600 inline-flex items-center px-3 py-1 border-2 border-red-600 text-sm font-bold uppercase tracking-widest transition-colors duration-300 transform -skew-x-6">
+                        SALE
+                    </a>
+                </div>
+
+                <!-- Right Actions -->
+                <div class="hidden sm:ml-6 sm:flex sm:items-center space-x-6">
+                    <!-- Search Bar -->
+                    <form action="shop.html" method="GET" class="relative group">
+                        <div class="flex items-center">
+                            <input type="text" name="q" placeholder="SEARCH..."
+                                class="w-0 transition-all duration-300 ease-in-out group-hover:w-48 group-focus-within:w-48 border-b-2 border-transparent focus:border-black focus:outline-none bg-transparent text-sm font-mono placeholder-gray-400 pl-8"
+                                autocomplete="off">
+                            <button type="submit" class="absolute left-0 text-gray-500 hover:text-black">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Language Switcher -->
+                    <div class="flex items-center space-x-2 text-sm font-bold font-mono">
+                        <a href="#" class="text-black border-b-2 border-black">EN</a>
+                        <span class="text-gray-300">|</span>
+                        <a href="#" class="text-gray-400 hover:text-black">ID</a>
+                    </div>
+
+                    <!-- Cart -->
+                    <a href="cart.html" class="text-black hover:text-gray-600 relative">
+                        <span class="sr-only">View cart</span>
+                        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2"
+                                d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                        </svg>
+                    </a>
+
+                    <div class="flex items-center space-x-4">
+                        <a href="login.html"
+                            class="text-sm font-bold uppercase tracking-widest text-black hover:text-gray-600 border-b-2 border-transparent hover:border-black transition-all">LOGIN</a>
+                        <a href="register.html"
+                            class="px-4 py-2 border-2 border-black text-sm font-bold uppercase tracking-widest text-black hover:bg-black hover:text-white transition-all">REGISTER</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+        <div class="flex items-center justify-center min-h-[calc(100vh-200px)] bg-white py-12 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-md w-full space-y-8">
+                <div>
+                    <h2
+                        class="mt-6 text-center text-4xl font-extrabold text-black uppercase tracking-tighter brand-font">
+                        REGISTER
+                    </h2>
+                    <p class="mt-2 text-center text-sm text-gray-500 font-mono uppercase tracking-widest">
+                        CREATE YOUR ACCOUNT
+                    </p>
+                </div>
+
+                <form class="mt-8 space-y-6" id="register-form">
+                    <div class="space-y-4">
+                        <div>
+                            <label for="name" class="sr-only">Full Name</label>
+                            <input id="name" name="name" type="text" autocomplete="name" required
+                                class="appearance-none relative block w-full px-3 py-3 border-2 border-black placeholder-gray-500 text-black focus:outline-none focus:ring-0 focus:border-black focus:bg-gray-50 sm:text-sm font-mono"
+                                placeholder="FULL NAME">
+                        </div>
+                        <div>
+                            <label for="email" class="sr-only">Email address</label>
+                            <input id="email" name="email" type="email" autocomplete="email" required
+                                class="appearance-none relative block w-full px-3 py-3 border-2 border-black placeholder-gray-500 text-black focus:outline-none focus:ring-0 focus:border-black focus:bg-gray-50 sm:text-sm font-mono"
+                                placeholder="EMAIL ADDRESS">
+                        </div>
+                        <div>
+                            <label for="password" class="sr-only">Password</label>
+                            <input id="password" name="password" type="password" autocomplete="new-password" required
+                                class="appearance-none relative block w-full px-3 py-3 border-2 border-black placeholder-gray-500 text-black focus:outline-none focus:ring-0 focus:border-black focus:bg-gray-50 sm:text-sm font-mono"
+                                placeholder="PASSWORD">
+                        </div>
+                        <div>
+                            <label for="password_confirmation" class="sr-only">Confirm Password</label>
+                            <input id="password_confirmation" name="password_confirmation" type="password"
+                                autocomplete="new-password" required
+                                class="appearance-none relative block w-full px-3 py-3 border-2 border-black placeholder-gray-500 text-black focus:outline-none focus:ring-0 focus:border-black focus:bg-gray-50 sm:text-sm font-mono"
+                                placeholder="CONFIRM PASSWORD">
+                        </div>
+                    </div>
+
+                    <div>
+                        <button type="submit"
+                            class="group relative w-full flex justify-center py-3 px-4 border-2 border-black text-sm font-bold uppercase tracking-widest text-white bg-black hover:bg-white hover:text-black transition-colors duration-300 shadow-[4px_4px_0_0_#000] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px]">
+                            REGISTER
+                        </button>
+                    </div>
+                </form>
+
+                <div class="text-center mt-6">
+                    <p class="text-sm font-mono text-gray-600">
+                        ALREADY HAVE AN ACCOUNT?
+                        <a href="login.html"
+                            class="font-bold text-black border-b-2 border-black hover:bg-black hover:text-white transition-colors uppercase tracking-wider">
+                            LOGIN
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white border-t-4 border-gray-800">
+        <div class="max-w-7xl mx-auto py-16 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div class="col-span-1 md:col-span-2">
+                    <span class="text-5xl font-bold tracking-tighter brand-font">ROOM200<span
+                            class="text-red-500">.</span></span>
+                    <p class="mt-6 text-gray-400 text-sm max-w-sm">
+                        PREMIUM STREETWEAR. NO COMPROMISE.
+                        <br>EST. 2025
+                    </p>
+                </div>
+                <div>
+                    <h3
+                        class="text-lg font-bold text-white tracking-widest uppercase mb-6 border-b border-gray-700 pb-2 inline-block">
+                        Shop</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#"
+                                class="text-sm text-gray-400 hover:text-white hover:underline uppercase tracking-wider">Men</a>
+                        </li>
+                        <li><a href="shop.html"
+                                class="text-sm text-gray-400 hover:text-white hover:underline uppercase tracking-wider">Women</a>
+                        </li>
+                        <li><a href="shop.html"
+                                class="text-sm text-gray-400 hover:text-white hover:underline uppercase tracking-wider">New
+                                Arrivals</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3
+                        class="text-lg font-bold text-white tracking-widest uppercase mb-6 border-b border-gray-700 pb-2 inline-block">
+                        Support</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#"
+                                class="text-sm text-gray-400 hover:text-white hover:underline uppercase tracking-wider">Contact
+                                Us</a></li>
+                        <li><a href="#"
+                                class="text-sm text-gray-400 hover:text-white hover:underline uppercase tracking-wider">FAQs</a>
+                        </li>
+                        <li><a href="#"
+                                class="text-sm text-gray-400 hover:text-white hover:underline uppercase tracking-wider">Shipping
+                                & Returns</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="mt-12 border-t border-gray-800 pt-8 flex justify-between items-center text-xs text-gray-500 uppercase tracking-widest">
+                <span>&copy; 2025 ROOM200. All rights reserved.</span>
+                <span>Designed for the streets.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

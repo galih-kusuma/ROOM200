@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Orders - ROOM200 Admin</title>
+
+    <!-- Fonts -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Styles -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white text-black flex flex-col min-h-screen">
+
+    <!-- Admin Navbar -->
+    <nav class="bg-white border-b-2 border-black sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="dashboard.html" class="text-4xl font-bold tracking-tighter brand-font text-black">
+                        ROOM200<span class="text-red-600">.</span> ADMIN
+                    </a>
+                </div>
+
+                <!-- Admin Links -->
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-8 items-center">
+                    <a href="dashboard.html"
+                        class="inline-flex items-center px-3 py-1 border-b-2 border-transparent text-gray-500 hover:text-black hover:bg-gray-100 text-sm font-bold uppercase tracking-widest transition-colors duration-300">
+                        Dashboard
+                    </a>
+                    <a href="products.html"
+                        class="inline-flex items-center px-3 py-1 border-b-2 border-transparent text-gray-500 hover:text-black hover:bg-gray-100 text-sm font-bold uppercase tracking-widest transition-colors duration-300">
+                        Products
+                    </a>
+                    <a href="orders.html"
+                        class="inline-flex items-center px-3 py-1 border-b-2 border-black bg-black text-white text-sm font-bold uppercase tracking-widest transition-colors duration-300">
+                        Orders
+                    </a>
+                    <a href="../index.html"
+                        class="inline-flex items-center px-3 py-1 border-2 border-red-600 text-red-600 hover:bg-red-600 hover:text-white text-sm font-bold uppercase tracking-widest transition-colors duration-300 transform -skew-x-6">
+                        Logout
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex justify-between items-center mb-12 border-b-4 border-black pb-6">
+                <h1 class="text-6xl font-extrabold text-black uppercase tracking-tighter brand-font italic">
+                    Order List
+                </h1>
+            </div>
+
+            <div class="overflow-x-auto border-4 border-black shadow-[12px_12px_0_0_#000]">
+                <table class="min-w-full divide-y-4 divide-black">
+                    <thead class="bg-black text-white">
+                        <tr>
+                            <th scope="col"
+                                class="px-6 py-4 text-left text-sm font-bold uppercase tracking-widest font-mono">Order
+                                ID</th>
+                            <th scope="col"
+                                class="px-6 py-4 text-left text-sm font-bold uppercase tracking-widest font-mono">Date
+                            </th>
+                            <th scope="col"
+                                class="px-6 py-4 text-left text-sm font-bold uppercase tracking-widest font-mono">Status
+                            </th>
+                            <th scope="col"
+                                class="px-6 py-4 text-left text-sm font-bold uppercase tracking-widest font-mono">Total
+                            </th>
+                            <th scope="col"
+                                class="px-6 py-4 text-right text-sm font-bold uppercase tracking-widest font-mono">
+                                Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y-2 divide-black bg-white">
+                        <!-- Order 1 -->
+                        <tr class="hover:bg-gray-50 transition-colors">
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-lg font-bold text-black uppercase tracking-wider brand-font">#1024
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-sm text-black font-mono font-bold">DEC 24, 2025</div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <span
+                                    class="inline-block px-3 py-1 text-xs font-bold uppercase tracking-widest bg-yellow-400 text-black border-2 border-black transform -rotate-1 shadow-[2px_2px_0_0_rgba(0,0,0,0.2)]">
+                                    Pending
+                                </span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-lg font-bold text-black font-mono">
+                                Rp 1.650.000
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+                                <a href="#"
+                                    class="inline-block text-black hover:text-white hover:bg-black px-3 py-1 border-2 border-black font-bold uppercase tracking-wider transition-all">View
+                                    Details</a>
+                            </td>
+                        </tr>
+
+                        <!-- Order 2 -->
+                        <tr class="hover:bg-gray-50 transition-colors">
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-lg font-bold text-black uppercase tracking-wider brand-font">#1023
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-sm text-black font-mono font-bold">DEC 20, 2025</div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <span
+                                    class="inline-block px-3 py-1 text-xs font-bold uppercase tracking-widest bg-black text-white border-2 border-black transform rotate-1 shadow-[2px_2px_0_0_rgba(0,0,0,0.2)]">
+                                    Shipped
+                                </span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-lg font-bold text-black font-mono">
+                                Rp 850.000
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+                                <a href="#"
+                                    class="inline-block text-black hover:text-white hover:bg-black px-3 py-1 border-2 border-black font-bold uppercase tracking-wider transition-all">View
+                                    Details</a>
+                            </td>
+                        </tr>
+
+                        <!-- Order 3 -->
+                        <tr class="hover:bg-gray-50 transition-colors">
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-lg font-bold text-black uppercase tracking-wider brand-font">#1022
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-sm text-black font-mono font-bold">DEC 18, 2025</div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <span
+                                    class="inline-block px-3 py-1 text-xs font-bold uppercase tracking-widest bg-red-600 text-white border-2 border-black transform -rotate-1 shadow-[2px_2px_0_0_rgba(0,0,0,0.2)]">
+                                    Cancelled
+                                </span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-lg font-bold text-black font-mono">
+                                Rp 500.000
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+                                <a href="#"
+                                    class="inline-block text-black hover:text-white hover:bg-black px-3 py-1 border-2 border-black font-bold uppercase tracking-wider transition-all">View
+                                    Details</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="flex justify-between items-center bg-gray-100 p-4 border-t-2 border-black">
+                    <span class="text-sm font-bold font-mono uppercase tracking-widest">Showing 1 to 3 of 8
+                        results</span>
+                    <div class="flex gap-2">
+                        <button
+                            class="px-4 py-2 border-2 border-gray-300 text-gray-400 font-bold uppercase tracking-widest cursor-not-allowed text-xs"
+                            disabled>Previous</button>
+                        <button
+                            class="px-4 py-2 border-2 border-black bg-white hover:bg-black hover:text-white text-black font-bold uppercase tracking-widest text-xs transition-all">Next</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

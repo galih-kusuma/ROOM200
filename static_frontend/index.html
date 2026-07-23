@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ROOM200</title>
+
+    <!-- Fonts -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Styles -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white text-black flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="bg-white border-b-2 border-black sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="text-4xl text-black tracking-tighter brand-font">
+                        ROOM200<span class="text-red-600">.</span>
+                    </a>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-8 items-center">
+                    <a href="index.html"
+                        class="inline-flex items-center px-3 py-1 border-b-2 border-black bg-black text-white text-sm font-bold uppercase tracking-widest transition-colors duration-300">
+                        HOME
+                    </a>
+                    <a href="shop.html"
+                        class="inline-flex items-center px-3 py-1 border-b-2 border-transparent text-gray-500 hover:text-black hover:bg-gray-100 text-sm font-bold uppercase tracking-widest transition-colors duration-300">
+                        MEN
+                    </a>
+                    <a href="shop.html"
+                        class="inline-flex items-center px-3 py-1 border-b-2 border-transparent text-gray-500 hover:text-black hover:bg-gray-100 text-sm font-bold uppercase tracking-widest transition-colors duration-300">
+                        WOMEN
+                    </a>
+                    <a href="shop.html"
+                        class="inline-flex items-center px-3 py-1 border-b-2 border-transparent text-gray-500 hover:text-black hover:bg-gray-100 text-sm font-bold uppercase tracking-widest transition-colors duration-300">
+                        ACCESSORIES
+                    </a>
+                    <a href="shop.html"
+                        class="text-red-600 hover:text-white hover:bg-red-600 inline-flex items-center px-3 py-1 border-2 border-red-600 text-sm font-bold uppercase tracking-widest transition-colors duration-300 transform -skew-x-6">
+                        SALE
+                    </a>
+                </div>
+
+                <!-- Right Actions -->
+                <div class="hidden sm:ml-6 sm:flex sm:items-center space-x-6">
+                    <!-- Search Bar -->
+                    <form action="shop.html" method="GET" class="relative group">
+                        <div class="flex items-center">
+                            <input type="text" name="q" placeholder="SEARCH..."
+                                class="w-0 transition-all duration-300 ease-in-out group-hover:w-48 group-focus-within:w-48 border-b-2 border-transparent focus:border-black focus:outline-none bg-transparent text-sm font-mono placeholder-gray-400 pl-8"
+                                autocomplete="off">
+                            <button type="submit" class="absolute left-0 text-gray-500 hover:text-black">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Language Switcher -->
+                    <div class="flex items-center space-x-2 text-sm font-bold font-mono">
+                        <a href="#" class="text-black border-b-2 border-black">EN</a>
+                        <span class="text-gray-300">|</span>
+                        <a href="#" class="text-gray-400 hover:text-black">ID</a>
+                    </div>
+
+                    <!-- Cart -->
+                    <a href="cart.html" class="text-black hover:text-gray-600 relative">
+                        <span class="sr-only">View cart</span>
+                        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2"
+                                d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                        </svg>
+                    </a>
+
+                    <div class="flex items-center space-x-4" id="nav-auth-container">
+                        <a href="login.html"
+                            class="text-sm font-bold uppercase tracking-widest text-black hover:text-gray-600 border-b-2 border-transparent hover:border-black transition-all">LOGIN</a>
+                        <a href="register.html"
+                            class="px-4 py-2 border-2 border-black text-sm font-bold uppercase tracking-widest text-black hover:bg-black hover:text-white transition-all">REGISTER</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+
+        <!-- Flash Sale Banner (Hero) -->
+        <div class="relative bg-black overflow-hidden border-b-2 border-black h-[900px]">
+            <!-- Set height to fix layout shift or ensure coverage -->
+            <div class="absolute inset-0">
+                <!-- Note: Video path assumes you will copy public/videos to static_frontend/videos -->
+                <video autoplay muted loop playsinline class="w-full h-full object-cover opacity-80">
+                    <source src="assets/videos/SKATE.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="absolute inset-0 bg-black mix-blend-multiply opacity-50"></div>
+            </div>
+            <div class="relative max-w-7xl mx-auto py-32 px-4 sm:py-48 sm:px-6 lg:px-8 text-center">
+                <h1
+                    class="text-5xl font-extrabold tracking-tight text-white sm:text-7xl lg:text-9xl mb-8 brand-font uppercase italic transform -skew-x-6">
+                    END OF SEASON
+                </h1>
+                <p
+                    class="mt-6 text-xl text-gray-300 max-w-2xl mx-auto font-mono tracking-wide bg-black inline-block px-4 py-2 transform skew-x-6 border border-white">
+                    LIMITED STOCK AVAILABLE
+                </p>
+                <div class="mt-12">
+                    <a href="shop.html"
+                        class="inline-block bg-red-600 border-2 border-red-600 py-4 px-12 text-2xl font-bold text-white uppercase tracking-widest hover:bg-white hover:text-black hover:border-white transition duration-300 transform -skew-x-12 shadow-[8px_8px_0_0_rgba(255,255,255,1)] hover:shadow-none hover:translate-x-1 hover:translate-y-1">
+                        SHOP SALE NOW
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Section -->
+        <div class="bg-white border-b-2 border-black">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div
+                    class="grid grid-cols-1 md:grid-cols-3 divide-y-2 md:divide-y-0 md:divide-x-2 divide-black text-center">
+                    <div class="p-12 hover:bg-gray-50 transition">
+                        <div class="text-5xl mb-6 text-black"><i class="fa-solid fa-rocket"></i></div>
+                        <h3 class="text-2xl font-bold uppercase tracking-widest mb-2 brand-font">FAST SHIPPING</h3>
+                        <p class="text-sm text-gray-600 font-mono">Worldwide delivery within 3-5 business days.</p>
+                    </div>
+                    <div class="p-12 hover:bg-gray-50 transition">
+                        <div class="text-5xl mb-6 text-black"><i class="fa-solid fa-gem"></i></div>
+                        <h3 class="text-2xl font-bold uppercase tracking-widest mb-2 brand-font">PREMIUM QUALITY</h3>
+                        <p class="text-sm text-gray-600 font-mono">Hand-picked materials for maximum durability.</p>
+                    </div>
+                    <div class="p-12 hover:bg-gray-50 transition">
+                        <div class="text-5xl mb-6 text-black"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h3 class="text-2xl font-bold uppercase tracking-widest mb-2 brand-font">SECURE CHECKOUT</h3>
+                        <p class="text-sm text-gray-600 font-mono">100% secure payment processing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Flash Sale Items Section -->
+        <div class="bg-white py-24 border-b-2 border-black">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between mb-16 border-b-4 border-black pb-4">
+                    <h2 class="text-5xl font-extrabold text-black uppercase tracking-tighter brand-font italic">FLASH
+                        SALE ITEMS</h2>
+                    <a href="shop.html"
+                        class="text-lg font-bold uppercase tracking-widest text-red-600 hover:text-black hover:underline underline-offset-4 border-2 border-transparent hover:border-black px-4 py-2 transition">VIEW
+                        ALL &rarr;</a>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                    <!-- Static Item 1 -->
+                    <div
+                        class="group relative border-2 border-black hover:shadow-[8px_8px_0_0_#000] transition-all duration-300">
+                        <div class="aspect-w-1 aspect-h-1 w-full bg-gray-100 overflow-hidden relative">
+                            <img src="assets/images/men.jfif" alt="Product"
+                                class="w-full h-full object-center object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                            <div
+                                class="absolute top-4 right-4 bg-red-600 text-white text-sm font-bold px-4 py-2 uppercase tracking-widest transform rotate-3 border-2 border-black shadow-[4px_4px_0_0_#000]">
+                                SALE 20%
+                            </div>
+                        </div>
+                        <div class="p-6 bg-white border-t-2 border-black">
+                            <h3 class="text-xl font-bold text-black uppercase tracking-wide brand-font truncate mb-2">
+                                <a href="product.html">
+                                    <span aria-hidden="true" class="absolute inset-0"></span>
+                                    VINTAGE SNEAKERS
+                                </a>
+                            </h3>
+                            <p class="text-sm text-gray-500 uppercase tracking-widest font-mono mb-4">Shoes</p>
+                            <div class="flex justify-between items-end">
+                                <span
+                                    class="text-xs text-gray-400 line-through decoration-red-600 decoration-2 font-mono text-lg">Rp
+                                    1.000.000</span>
+                                <span class="text-2xl font-bold text-red-600 font-mono">Rp 800.000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Static Item 2 -->
+                    <div
+                        class="group relative border-2 border-black hover:shadow-[8px_8px_0_0_#000] transition-all duration-300">
+                        <div class="aspect-w-1 aspect-h-1 w-full bg-gray-100 overflow-hidden relative">
+                            <img src="assets/images/women.jfif" alt="Product"
+                                class="w-full h-full object-center object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                            <div
+                                class="absolute top-4 right-4 bg-red-600 text-white text-sm font-bold px-4 py-2 uppercase tracking-widest transform rotate-3 border-2 border-black shadow-[4px_4px_0_0_#000]">
+                                SALE 15%
+                            </div>
+                        </div>
+                        <div class="p-6 bg-white border-t-2 border-black">
+                            <h3 class="text-xl font-bold text-black uppercase tracking-wide brand-font truncate mb-2">
+                                <a href="product.html">
+                                    <span aria-hidden="true" class="absolute inset-0"></span>
+                                    WOOL JACKET
+                                </a>
+                            </h3>
+                            <p class="text-sm text-gray-500 uppercase tracking-widest font-mono mb-4">Clothing</p>
+                            <div class="flex justify-between items-end">
+                                <span
+                                    class="text-xs text-gray-400 line-through decoration-red-600 decoration-2 font-mono text-lg">Rp
+                                    1.500.000</span>
+                                <span class="text-2xl font-bold text-red-600 font-mono">Rp 1.275.000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Static Item 3 -->
+                    <div
+                        class="group relative border-2 border-black hover:shadow-[8px_8px_0_0_#000] transition-all duration-300">
+                        <div class="aspect-w-1 aspect-h-1 w-full bg-gray-100 overflow-hidden relative">
+                            <img src="assets/images/denim_pants_room.png" alt="Product"
+                                class="w-full h-full object-center object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                            <div
+                                class="absolute top-4 right-4 bg-red-600 text-white text-sm font-bold px-4 py-2 uppercase tracking-widest transform rotate-3 border-2 border-black shadow-[4px_4px_0_0_#000]">
+                                SALE 10%
+                            </div>
+                        </div>
+                        <div class="p-6 bg-white border-t-2 border-black">
+                            <h3 class="text-xl font-bold text-black uppercase tracking-wide brand-font truncate mb-2">
+                                <a href="product.html">
+                                    <span aria-hidden="true" class="absolute inset-0"></span>
+                                    BLACK DENIM
+                                </a>
+                            </h3>
+                            <p class="text-sm text-gray-500 uppercase tracking-widest font-mono mb-4">Bottoms</p>
+                            <div class="flex justify-between items-end">
+                                <span
+                                    class="text-xs text-gray-400 line-through decoration-red-600 decoration-2 font-mono text-lg">Rp
+                                    500.000</span>
+                                <span class="text-2xl font-bold text-red-600 font-mono">Rp 450.000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Static Item 4 -->
+                    <div
+                        class="group relative border-2 border-black hover:shadow-[8px_8px_0_0_#000] transition-all duration-300">
+                        <div class="aspect-w-1 aspect-h-1 w-full bg-gray-100 overflow-hidden relative">
+                            <img src="assets/images/1766561266_baju.png" alt="Product"
+                                class="w-full h-full object-center object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                            <div
+                                class="absolute top-4 right-4 bg-red-600 text-white text-sm font-bold px-4 py-2 uppercase tracking-widest transform rotate-3 border-2 border-black shadow-[4px_4px_0_0_#000]">
+                                SALE 25%
+                            </div>
+                        </div>
+                        <div class="p-6 bg-white border-t-2 border-black">
+                            <h3 class="text-xl font-bold text-black uppercase tracking-wide brand-font truncate mb-2">
+                                <a href="product.html">
+                                    <span aria-hidden="true" class="absolute inset-0"></span>
+                                    GRAPHIC TEE
+                                </a>
+                            </h3>
+                            <p class="text-sm text-gray-500 uppercase tracking-widest font-mono mb-4">Tops</p>
+                            <div class="flex justify-between items-end">
+                                <span
+                                    class="text-xs text-gray-400 line-through decoration-red-600 decoration-2 font-mono text-lg">Rp
+                                    300.000</span>
+                                <span class="text-2xl font-bold text-red-600 font-mono">Rp 225.000</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- New Arrivals Section -->
+        <div class="bg-white py-24 border-b-2 border-black">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between mb-16 border-b-4 border-black pb-4">
+                    <h2 class="text-5xl font-extrabold text-black uppercase tracking-tighter brand-font italic">NEW
+                        ARRIVALS</h2>
+                    <a href="shop.html"
+                        class="text-lg font-bold uppercase tracking-widest text-black hover:text-red-600 hover:underline underline-offset-4 border-2 border-transparent hover:border-black px-4 py-2 transition">VIEW
+                        ALL &rarr;</a>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                    <!-- Static Item A -->
+                    <div
+                        class="group relative border-2 border-black hover:shadow-[8px_8px_0_0_#000] transition-all duration-300">
+                        <div class="aspect-w-1 aspect-h-1 w-full bg-gray-100 overflow-hidden relative">
+                            <img src="assets/images/women.jfif" alt="Product"
+                                class="w-full h-full object-center object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                            <div
+                                class="absolute top-4 right-4 bg-black text-white text-sm font-bold px-4 py-2 uppercase tracking-widest transform -rotate-3 border-2 border-white shadow-[4px_4px_0_0_rgba(0,0,0,0.5)]">
+                                NEW
+                            </div>
+                        </div>
+                        <div class="p-6 bg-white border-t-2 border-black">
+                            <h3 class="text-xl font-bold text-black uppercase tracking-wide brand-font truncate mb-2">
+                                <a href="product.html">
+                                    <span aria-hidden="true" class="absolute inset-0"></span>
+                                    SUMMER DRESS
+                                </a>
+                            </h3>
+                            <p class="text-sm text-gray-500 uppercase tracking-widest font-mono mb-4">Women</p>
+                            <div class="flex justify-between items-end">
+                                <span class="text-2xl font-bold text-black font-mono">Rp 550.000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Static Item B -->
+                    <div
+                        class="group relative border-2 border-black hover:shadow-[8px_8px_0_0_#000] transition-all duration-300">
+                        <div class="aspect-w-1 aspect-h-1 w-full bg-gray-100 overflow-hidden relative">
+                            <img src="assets/images/men.jfif" alt="Product"
+                                class="w-full h-full object-center object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                            <div
+                                class="absolute top-4 right-4 bg-black text-white text-sm font-bold px-4 py-2 uppercase tracking-widest transform -rotate-3 border-2 border-white shadow-[4px_4px_0_0_rgba(0,0,0,0.5)]">
+                                NEW
+                            </div>
+                        </div>
+                        <div class="p-6 bg-white border-t-2 border-black">
+                            <h3 class="text-xl font-bold text-black uppercase tracking-wide brand-font truncate mb-2">
+                                <a href="product.html">
+                                    <span aria-hidden="true" class="absolute inset-0"></span>
+                                    OVERSIZED HOODIE
+                                </a>
+                            </h3>
+                            <p class="text-sm text-gray-500 uppercase tracking-widest font-mono mb-4">Unisex</p>
+                            <div class="flex justify-between items-end">
+                                <span class="text-2xl font-bold text-black font-mono">Rp 450.000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Static Item C -->
+                    <div
+                        class="group relative border-2 border-black hover:shadow-[8px_8px_0_0_#000] transition-all duration-300">
+                        <div class="aspect-w-1 aspect-h-1 w-full bg-gray-100 overflow-hidden relative">
+                            <img src="assets/images/skateboard.jfif" alt="Product"
+                                class="w-full h-full object-center object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                            <div
+                                class="absolute top-4 right-4 bg-black text-white text-sm font-bold px-4 py-2 uppercase tracking-widest transform -rotate-3 border-2 border-white shadow-[4px_4px_0_0_rgba(0,0,0,0.5)]">
+                                NEW
+                            </div>
+                        </div>
+                        <div class="p-6 bg-white border-t-2 border-black">
+                            <h3 class="text-xl font-bold text-black uppercase tracking-wide brand-font truncate mb-2">
+                                <a href="product.html">
+                                    <span aria-hidden="true" class="absolute inset-0"></span>
+                                    LEATHER ACCESSORY
+                                </a>
+                            </h3>
+                            <p class="text-sm text-gray-500 uppercase tracking-widest font-mono mb-4">Accessories</p>
+                            <div class="flex justify-between items-end">
+                                <span class="text-2xl font-bold text-black font-mono">Rp 200.000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Static Item D -->
+                    <div
+                        class="group relative border-2 border-black hover:shadow-[8px_8px_0_0_#000] transition-all duration-300">
+                        <div class="aspect-w-1 aspect-h-1 w-full bg-gray-100 overflow-hidden relative">
+                            <img src="assets/images/women.jfif" alt="Product"
+                                class="w-full h-full object-center object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                            <div
+                                class="absolute top-4 right-4 bg-black text-white text-sm font-bold px-4 py-2 uppercase tracking-widest transform -rotate-3 border-2 border-white shadow-[4px_4px_0_0_rgba(0,0,0,0.5)]">
+                                NEW
+                            </div>
+                        </div>
+                        <div class="p-6 bg-white border-t-2 border-black">
+                            <h3 class="text-xl font-bold text-black uppercase tracking-wide brand-font truncate mb-2">
+                                <a href="product.html">
+                                    <span aria-hidden="true" class="absolute inset-0"></span>
+                                    CHIC BLAZER
+                                </a>
+                            </h3>
+                            <p class="text-sm text-gray-500 uppercase tracking-widest font-mono mb-4">Women</p>
+                            <div class="flex justify-between items-end">
+                                <span class="text-2xl font-bold text-black font-mono">Rp 850.000</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Categories Grid -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+            <h2
+                class="text-5xl font-extrabold text-black uppercase tracking-tighter mb-16 text-center brand-font italic relative inline-block left-1/2 transform -translate-x-1/2 border-b-4 border-red-600 pb-2">
+                FIND YOUR STYLE
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <a href="shop.html"
+                    class="group relative block h-[500px] border-2 border-black overflow-hidden hover:shadow-[12px_12px_0_0_#000] transition-all duration-300">
+                    <img src="assets/images/men.jfif" alt="Men"
+                        class="absolute inset-0 w-full h-full object-cover grayscale transition-all duration-700 group-hover:scale-110 group-hover:grayscale-0">
+                    <div class="absolute inset-0 bg-black opacity-30 group-hover:opacity-10 transition-opacity"></div>
+                    <div
+                        class="absolute bottom-0 left-0 w-full bg-white border-t-2 border-black p-6 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                        <span
+                            class="text-4xl font-bold uppercase tracking-tighter brand-font text-black group-hover:text-red-600 transition-colors">MEN</span>
+                        <span class="block text-sm font-mono text-gray-500 mt-1 uppercase tracking-widest">SHOP
+                            COLLECTION &rarr;</span>
+                    </div>
+                </a>
+
+                <a href="shop.html"
+                    class="group relative block h-[500px] border-2 border-black overflow-hidden hover:shadow-[12px_12px_0_0_#000] transition-all duration-300">
+                    <img src="assets/images/women.jfif" alt="Women"
+                        class="absolute inset-0 w-full h-full object-cover grayscale transition-all duration-700 group-hover:scale-110 group-hover:grayscale-0">
+                    <div class="absolute inset-0 bg-black opacity-30 group-hover:opacity-10 transition-opacity"></div>
+                    <div
+                        class="absolute bottom-0 left-0 w-full bg-white border-t-2 border-black p-6 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                        <span
+                            class="text-4xl font-bold uppercase tracking-tighter brand-font text-black group-hover:text-red-600 transition-colors">WOMEN</span>
+                        <span class="block text-sm font-mono text-gray-500 mt-1 uppercase tracking-widest">SHOP
+                            COLLECTION &rarr;</span>
+                    </div>
+                </a>
+
+                <a href="shop.html"
+                    class="group relative block h-[500px] border-2 border-black overflow-hidden hover:shadow-[12px_12px_0_0_#000] transition-all duration-300">
+                    <img src="assets/images/skateboard.jfif" alt="Accessories"
+                        class="absolute inset-0 w-full h-full object-cover grayscale transition-all duration-700 group-hover:scale-110 group-hover:grayscale-0">
+                    <div class="absolute inset-0 bg-black opacity-30 group-hover:opacity-10 transition-opacity"></div>
+                    <div
+                        class="absolute bottom-0 left-0 w-full bg-white border-t-2 border-black p-6 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                        <span
+                            class="text-4xl font-bold uppercase tracking-tighter brand-font text-black group-hover:text-red-600 transition-colors">ACCESSORIES</span>
+                        <span class="block text-sm font-mono text-gray-500 mt-1 uppercase tracking-widest">SHOP
+                            COLLECTION &rarr;</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white border-t-4 border-gray-800">
+        <div class="max-w-7xl mx-auto py-16 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div class="col-span-1 md:col-span-2">
+                    <span class="text-5xl font-bold tracking-tighter brand-font">ROOM200<span
+                            class="text-red-500">.</span></span>
+                    <p class="mt-6 text-gray-400 text-sm max-w-sm">
+                        PREMIUM STREETWEAR. NO COMPROMISE.
+                        <br>EST. 2025
+                    </p>
+                </div>
+                <div>
+                    <h3
+                        class="text-lg font-bold text-white tracking-widest uppercase mb-6 border-b border-gray-700 pb-2 inline-block">
+                        Shop</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#"
+                                class="text-sm text-gray-400 hover:text-white hover:underline uppercase tracking-wider">Men</a>
+                        </li>
+                        <li><a href="shop.html"
+                                class="text-sm text-gray-400 hover:text-white hover:underline uppercase tracking-wider">Women</a>
+                        </li>
+                        <li><a href="shop.html"
+                                class="text-sm text-gray-400 hover:text-white hover:underline uppercase tracking-wider">New
+                                Arrivals</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3
+                        class="text-lg font-bold text-white tracking-widest uppercase mb-6 border-b border-gray-700 pb-2 inline-block">
+                        Support</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#"
+                                class="text-sm text-gray-400 hover:text-white hover:underline uppercase tracking-wider">Contact
+                                Us</a></li>
+                        <li><a href="#"
+                                class="text-sm text-gray-400 hover:text-white hover:underline uppercase tracking-wider">FAQs</a>
+                        </li>
+                        <li><a href="#"
+                                class="text-sm text-gray-400 hover:text-white hover:underline uppercase tracking-wider">Shipping
+                                & Returns</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="mt-12 border-t border-gray-800 pt-8 flex justify-between items-center text-xs text-gray-500 uppercase tracking-widest">
+                <span>&copy; 2025 ROOM200. All rights reserved.</span>
+                <span>Designed for the streets.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

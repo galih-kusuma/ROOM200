@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dashboard - ROOM200 Admin</title>
+
+    <!-- Fonts -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Styles -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white text-black flex flex-col min-h-screen">
+
+    <!-- Admin Navbar -->
+    <nav class="bg-white border-b-2 border-black sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="dashboard.html" class="text-4xl font-bold tracking-tighter brand-font text-black">
+                        ROOM200<span class="text-red-600">.</span> ADMIN
+                    </a>
+                </div>
+
+                <!-- Admin Links -->
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-8 items-center">
+                    <a href="dashboard.html"
+                        class="inline-flex items-center px-3 py-1 border-b-2 border-black bg-black text-white text-sm font-bold uppercase tracking-widest transition-colors duration-300">
+                        Dashboard
+                    </a>
+                    <a href="products.html"
+                        class="inline-flex items-center px-3 py-1 border-b-2 border-transparent text-gray-500 hover:text-black hover:bg-gray-100 text-sm font-bold uppercase tracking-widest transition-colors duration-300">
+                        Products
+                    </a>
+                    <a href="orders.html"
+                        class="inline-flex items-center px-3 py-1 border-b-2 border-transparent text-gray-500 hover:text-black hover:bg-gray-100 text-sm font-bold uppercase tracking-widest transition-colors duration-300">
+                        Orders
+                    </a>
+                    <a href="../index.html"
+                        class="inline-flex items-center px-3 py-1 border-2 border-red-600 text-red-600 hover:bg-red-600 hover:text-white text-sm font-bold uppercase tracking-widest transition-colors duration-300 transform -skew-x-6">
+                        Logout
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <h1
+                class="text-6xl font-extrabold text-black uppercase tracking-tighter brand-font italic mb-12 border-b-4 border-black pb-6">
+                Overview
+            </h1>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+                <!-- Total Products -->
+                <div
+                    class="bg-white border-4 border-black p-8 hover:shadow-[12px_12px_0_0_#000] transition-all duration-300 group">
+                    <div class="flex items-center justify-between mb-6">
+                        <h3 class="text-xl font-bold uppercase tracking-widest text-gray-500 font-mono">Total Products
+                        </h3>
+                        <div class="p-3 bg-black text-white group-hover:bg-red-600 transition-colors">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2"
+                                    d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <p class="text-7xl font-extrabold brand-font text-black mb-6">12</p>
+                    <div class="pt-6 border-t-4 border-black">
+                        <a href="products.html"
+                            class="text-sm font-bold uppercase tracking-widest text-black hover:text-red-600 flex items-center group-hover:translate-x-2 transition-transform">
+                            Manage Products <span class="ml-2">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Total Revenue -->
+                <div
+                    class="bg-black border-4 border-black p-8 text-white hover:translate-y-[-4px] transition-all duration-300 shadow-[12px_12px_0_0_#gray-500]">
+                    <div class="flex items-center justify-between mb-6">
+                        <h3 class="text-xl font-bold uppercase tracking-widest text-gray-400 font-mono">Total Revenue
+                        </h3>
+                        <div class="p-3 bg-white text-black">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2"
+                                    d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
+                                </path>
+                            </svg>
+                        </div>
+                    </div>
+                    <p class="text-5xl font-extrabold brand-font text-white mb-6">Rp 12.5M</p>
+                    <div class="pt-6 border-t-4 border-white">
+                        <a href="orders.html"
+                            class="text-sm font-bold uppercase tracking-widest text-white hover:text-gray-300 flex items-center">
+                            View Transactions <span class="ml-2">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Total Orders -->
+                <div
+                    class="bg-white border-4 border-black p-8 hover:shadow-[12px_12px_0_0_#000] transition-all duration-300 group">
+                    <div class="flex items-center justify-between mb-6">
+                        <h3 class="text-xl font-bold uppercase tracking-widest text-gray-500 font-mono">Total Orders
+                        </h3>
+                        <div class="p-3 bg-black text-white group-hover:bg-red-600 transition-colors">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2"
+                                    d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <p class="text-7xl font-extrabold brand-font text-black mb-6">8</p>
+                    <div class="pt-6 border-t-4 border-black">
+                        <a href="orders.html"
+                            class="text-sm font-bold uppercase tracking-widest text-black hover:text-red-600 flex items-center group-hover:translate-x-2 transition-transform">
+                            View Orders <span class="ml-2">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t-4 border-black pt-12">
+                <h2 class="text-3xl font-bold uppercase brand-font mb-8">Quick Actions</h2>
+                <div class="flex flex-wrap gap-6">
+                    <a href="products.html"
+                        class="px-8 py-4 bg-black text-white text-lg font-bold uppercase tracking-widest hover:bg-white hover:text-black border-4 border-black transition-all shadow-[8px_8px_0_0_#gray-400] hover:shadow-none hover:translate-x-[4px] hover:translate-y-[4px]">
+                        + Add New Product
+                    </a>
+                    <a href="#"
+                        class="px-8 py-4 bg-white text-black text-lg font-bold uppercase tracking-widest hover:bg-black hover:text-white border-4 border-black transition-all shadow-[8px_8px_0_0_#000] hover:shadow-none hover:translate-x-[4px] hover:translate-y-[4px]">
+                        + Add Category
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
